@@ -1,0 +1,119 @@
+:root {
+	--backgroundColor: #FFFFFF;
+	--textColor: #000000;
+}
+* {
+	margin: 0;
+	padding: 0;
+}
+html[data-theme="dark"] {
+	--backgroundColor: #121212;
+	--textColor: #FFFFFF;
+}
+html, body, #map {
+	background-color: var(--backgroundColor);
+	color: var(--textColor);
+}
+body {
+	font-family: system-ui, Arial, sans-serif;
+}
+
+div#content {
+	border: 1px solid green;
+	position: absolute;
+	top: 32px;
+	bottom: 64px;
+	left: 0px;
+	right: 0px;
+	overflow-x: hidden;
+	overflow-y: auto;
+
+	font-family: "Times New Roman", Times, serif;
+	font-size: 1em;
+	line-height: 130%;
+	text-align: justify;
+	text-indent: 1em;
+	padding: 0.2em 2% 0.2em 2%;
+}
+/* linki bez href */
+div#content a[data-link] {
+	color: blue;
+	text-decoration: underline;
+	cursor: pointer;
+}
+/*
+div#content a[data-link]:hover {
+	color: darkblue;
+}
+*/
+/* navbar */
+div.navbar-top {
+	position: absolute;
+	height: 32px;
+	top: 0px;
+	left: 0px;
+	right: 0px;
+}
+div.navbar-bottom {
+	position: absolute;
+	height: 64px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	display: flex;
+	justify-content: center;
+}
+div.tabs-bar {
+	display: flex;
+	gap: 2px;
+}
+div.tab-button {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	padding: 12px;
+	cursor: pointer;
+	background-color: #f6f6f6;
+}
+div.tab-button:hover {
+	background-color: #f0f0f0;
+}
+div.tab-button div.tab-icon img {
+	width: 32px;
+	height: 32px;
+}
+div.tab-button div.tab-text {
+	margin-top: 6px;
+	font-size: 14px;
+	text-align: center;
+}
+/* warstwa blokująca */
+div.blocking-layer {
+	position: absolute;
+	top: 0px;
+	bottom: 0px;
+	left: 0px;
+	right: 0px;
+	background-color: rgba(0, 0, 0, 0.3);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+div.hidden {
+	display: none;
+}
+div.alert {
+	border: 1px solid red;
+	background-color: #d88080;
+	color: red;
+	width: 400px;
+	height: 200px;
+}
+div.alert button {
+	border: 1px solid red;
+	background-color: #d88080;
+	color: red;
+	cursor: pointer;
+}
+
